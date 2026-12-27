@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16110B"/>
+      <stop offset="100%" stop-color="#2C2014"/>
+    </linearGradient>
+    <linearGradient id="silo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5B4833"/>
+      <stop offset="50%" stop-color="#3A2D20"/>
+      <stop offset="100%" stop-color="#241B12"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <path d="M16 10 H48 V40 L37 54 H27 L16 40 Z" fill="url(#silo)" stroke="#B38E59" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M19 14 H45 V39 L35.5 51 H28.5 L19 39 Z" fill="#18120C"/>
+  <path d="M20 34 Q32 20 44 34" fill="none" stroke="#F55D4E" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="21" cy="34" r="3.4" fill="#FFE394" stroke="#F55D4E" stroke-width="1.4"/>
+  <circle cx="43" cy="34" r="3.4" fill="#F5B53B"/>
+  <rect x="6" y="29" width="9" height="8" rx="2" fill="#59636E" stroke="#F5B53B" stroke-width="1.5"/>
+  <polygon points="15,31 28,26 28,39 15,35" fill="#66E6F2" fill-opacity="0.32" stroke="#66E6F2" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <circle cx="30" cy="43" r="2.2" fill="#F0B93E"/>
+  <circle cx="34" cy="46" r="2.2" fill="#FFE394"/>
+  <circle cx="32" cy="54" r="2.4" fill="#F0B93E"/>
+  <circle cx="29" cy="58" r="2" fill="#C98A24"/>
+  <circle cx="35" cy="58" r="2" fill="#FFE394"/>
+</svg>

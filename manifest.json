@@ -1,0 +1,19 @@
+{
+  "name": "SiloBurst",
+  "short_name": "SiloBurst",
+  "version": "1.0.1",
+  "author": "DeepFundAI",
+  "copyright": "© 2026 DeepFundAI · Original Work. All Rights Reserved. Unauthorized mirroring or redistribution prohibited.",
+  "description": "Slide twin air cannons, hold to charge pressure, and shatter jammed silo arches to unleash grain avalanches before vessel pressure bursts.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#14171C",
+  "theme_color": "#20262F",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
